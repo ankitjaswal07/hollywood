@@ -1,0 +1,56 @@
+/**
+ * Hollywood Elite — admin meta box styling.
+ */
+.hee-meta-groups {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 20px;
+	margin-top: 8px;
+}
+
+.hee-meta-group {
+	margin: 0;
+	padding: 16px 18px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left: 3px solid #c9a349;
+}
+
+.hee-meta-group legend {
+	padding: 0 6px;
+	font-weight: 600;
+	font-size: 13px;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #9d7c2f;
+}
+
+.hee-meta-field {
+	margin: 0 0 14px;
+}
+
+.hee-meta-field:last-child {
+	margin-bottom: 0;
+}
+
+.hee-meta-field label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+}
+
+.hee-meta-field .description {
+	display: block;
+	margin-top: 4px;
+	color: #646970;
+}
+
+.hee-media-count {
+	display: inline-block;
+	margin-left: 8px;
+	color: #646970;
+}
+
+.hee-media-button {
+	margin-top: 2px;
+}

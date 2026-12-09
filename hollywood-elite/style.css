@@ -1,0 +1,21 @@
+/*
+Theme Name: Hollywood Elite
+Theme URI: https://hollywoodseliteescorts.com/
+Author: Hollywood Elite Studio
+Author URI: https://hollywoodseliteescorts.com/
+Description: A premium, fully dynamic WordPress directory theme for Hollywood Elite Escorts. Golden-age Hollywood styling with a warm noir, champagne-gold and ivory design system. Includes a companion directory with cascading region/city search, nested location permalinks, verified & premium profiles, guest reviews, packages, booking enquiries, an 18+ age gate, SEO controls and a one-click demo importer.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.9
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: hollywood-elite
+Tags: directory, custom-post-types, dark, gold, custom-colors, custom-menu, featured-images, translation-ready, two-columns, responsive-layout
+*/
+
+/*
+ * All visual styling lives in /assets/css/main.css and is enqueued by
+ * inc/assets.php. This file intentionally only carries the theme header so
+ * that WordPress can identify the theme.
+ */
