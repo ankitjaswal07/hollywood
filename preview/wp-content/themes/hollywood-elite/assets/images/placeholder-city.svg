@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-label="Destination image coming soon">
+	<defs>
+		<linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#201c18"/>
+			<stop offset="0.6" stop-color="#12100e"/>
+			<stop offset="1" stop-color="#0b0a09"/>
+		</linearGradient>
+		<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#c9a349" stop-opacity="0.22"/>
+			<stop offset="1" stop-color="#c9a349" stop-opacity="0"/>
+		</linearGradient>
+	</defs>
+	<rect width="900" height="640" fill="url(#dusk)"/>
+	<rect width="900" height="420" fill="url(#sky)"/>
+	<circle cx="700" cy="150" r="64" fill="#e3c274" fill-opacity="0.14"/>
+	<path d="M0 470h90v-90h60v90h70v-140h54v140h82v-70h70v70h96v-170h58v170h84v-96h64v96h92v-130h60v130h120v170H0z" fill="#050505" fill-opacity="0.75"/>
+	<g stroke="#c9a349" stroke-opacity="0.45">
+		<path d="M0 520h900" />
+		<path d="M0 596h900" stroke-opacity="0.18"/>
+	</g>
+	<text x="60" y="586" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="7" fill="#9a8f83">DESTINATION PHOTOGRAPHY</text>
+	<rect x="24" y="24" width="852" height="592" fill="none" stroke="#c9a349" stroke-opacity="0.2"/>
+</svg>
